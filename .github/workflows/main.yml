@@ -29,6 +29,9 @@ jobs:
 
       - name: Installer Android SDK
         uses: android-actions/setup-android@v3
+        
+      - name: Accepter les licences Android
+        run: yes | sdkmanager --licenses
 
       - name: Installer les dependances
         run: npm install
